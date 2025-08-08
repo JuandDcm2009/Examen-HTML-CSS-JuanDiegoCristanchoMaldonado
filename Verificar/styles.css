@@ -1,0 +1,109 @@
+body {
+    font-family: "Poppins";
+    border: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+:root {
+    margin: 0;
+    border: 0;
+    padding: 0;
+    height: 100vh;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+header {
+    position: sticky;
+    width: 100%;
+    background-color: #007EA7;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 1px 3px 1px rgba(185, 185, 185, 0.822);
+}
+
+.left-section {
+    margin-left: 20px;
+}
+
+.right-section {
+    margin-right: 20px;
+}
+
+main .h2 {
+    align-self: flex-start;
+    margin: 10px 0px;
+    margin-top: 30px;
+    margin-left: 20px;
+    font-weight: normal;
+    color: #021450;
+    font-size: 2rem;
+    line-height: 40px;   
+}
+
+main h1 {
+    color: #021450;
+    font-weight: normal;
+    font-size: 1rem;
+    text-align: center;
+    width: 80%;
+}
+
+main p {
+    color: #021450;
+    font-weight: normal;
+    font-size: 0.9rem;
+    
+}
+
+form {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+form input {
+    border: #021450 1px solid;
+    color: #021450;
+    border-radius: 10px;
+    width: 50px;
+    height: 50px;
+    text-align: center;
+}
+
+input:focus {
+    color: #021450;
+}
+
+input::placeholder {
+    color: #021450;
+    font-size: 1rem;
+}
+
+
+
+.ingresar-link {
+    margin-top: 80px;
+    border:#021450 1px solid;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #021450;
+    padding: 8px 70px;
+}
